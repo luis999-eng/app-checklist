@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <title>App Development Checklist</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <style>
     body {
       font-family: 'Segoe UI', sans-serif;
@@ -22,25 +23,24 @@
       border-radius: 12px;
       box-shadow: 0 0 15px rgba(0,0,0,0.1);
     }
-    .step {
-      display: flex;
-      align-items: center;
+    details {
       margin-bottom: 15px;
-      padding: 10px;
       border-left: 5px solid #4CAF50;
       background: #f9f9f9;
       border-radius: 6px;
+      padding: 10px;
     }
-    .step input[type="checkbox"] {
-      margin-right: 10px;
-      transform: scale(1.2);
+    summary {
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 1.05em;
     }
-    .step a {
+    a {
       text-decoration: none;
       color: #007BFF;
       font-weight: bold;
     }
-    .step a:hover {
+    a:hover {
       text-decoration: underline;
     }
     #progress {
@@ -49,31 +49,92 @@
       text-align: center;
       color: #4CAF50;
     }
+    input[type="checkbox"] {
+      margin-right: 10px;
+      transform: scale(1.2);
+    }
   </style>
 </head>
 <body>
   <h1>✅ Web & Mobile App Development Checklist</h1>
   <div class="container" id="checklist">
-    <div class="step"><input type="checkbox" onchange="updateProgress()"> 1. 🧠 Define Your App Idea — <a href="https://easy-peasy.ai/templates/checklist-generator" target="_blank">Easy-Peasy AI</a></div>
-    <div class="step"><input type="checkbox" onchange="updateProgress()"> 2. 🗂️ Create Wireframes — <a href="https://www.figma.com/community/plugin/1159123024924461421/Diagram" target="_blank">Figma + AI</a></div>
-    <div class="step"><input type="checkbox" onchange="updateProgress()"> 3. 🏗️ Choose Tech Stack — <a href="https://quillbot.com/ai-writing-tools/ai-checklist-generator" target="_blank">QuillBot AI</a></div>
-    <div class="step"><input type="checkbox" onchange="updateProgress()"> 4. 🧑‍💻 Set Up Dev Environment — <a href="https://code.visualstudio.com/docs/setup/setup-overview" target="_blank">VS Code Guide</a></div>
-    <div class="step"><input type="checkbox" onchange="updateProgress()"> 5. 🔌 Build Frontend — <a href="https://platform.openai.com/examples" target="_blank">OpenAI Playground</a></div>
-    <div class="step"><input type="checkbox" onchange="updateProgress()"> 6. 🗃️ Build Backend API — <a href="https://firebase.google.com/docs/web/setup" target="_blank">Firebase Setup</a></div>
-    <div class="step"><input type="checkbox" onchange="updateProgress()"> 7. 🔗 Connect Frontend to Backend — <a href="https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API" target="_blank">Fetch API Guide</a></div>
-    <div class="step"><input type="checkbox" onchange="updateProgress()"> 8. 🔐 Add Authentication — <a href="https://firebase.google.com/docs/auth" target="_blank">Firebase Auth</a></div>
-    <div class="step"><input type="checkbox" onchange="updateProgress()"> 9. 🧪 Test Your App — <a href="https://jestjs.io/docs/getting-started" target="_blank">Jest Testing</a></div>
-    <div class="step"><input type="checkbox" onchange="updateProgress()"> 10. 🚀 Deploy Web App — <a href="https://vercel.com/docs" target="_blank">Vercel Deployment</a></div>
-    <div class="step"><input type="checkbox" onchange="updateProgress()"> 11. 📱 Deploy Mobile App — <a href="https://docs.flutter.dev/deployment" target="_blank">Flutter Deployment</a></div>
-    <div class="step"><input type="checkbox" onchange="updateProgress()"> 12. 🧠 Add AI Features — <a href="https://platform.openai.com/docs" target="_blank">OpenAI API Docs</a></div>
-    <div class="step"><input type="checkbox" onchange="updateProgress()"> 13. 📊 Track Analytics — <a href="https://firebase.google.com/docs/analytics" target="_blank">Firebase Analytics</a></div>
-    <div class="step"><input type="checkbox" onchange="updateProgress()"> 14. 🛠️ Maintain & Update — <a href="https://docs.github.com/en/actions" target="_blank">GitHub Actions</a></div>
+
+    <details>
+      <summary><input type="checkbox" onchange="updateProgress()"> 1. 🧠 Define Your App Idea</summary>
+      <p>Start with clarity. Define your app’s purpose, target audience, and key features. This sets the foundation for everything that follows. <a href="https://easy-peasy.ai/templates/checklist-generator" target="_blank">Use Easy-Peasy AI</a> to brainstorm and refine your concept.</p>
+    </details>
+
+    <details>
+      <summary><input type="checkbox" onchange="updateProgress()"> 2. 🗂️ Create Wireframes & UI Mockups</summary>
+      <p>Sketch the user journey and interface layout. This helps visualize how users will interact with your app. <a href="https://www.figma.com/community/plugin/1159123024924461421/Diagram" target="_blank">Figma + AI Plugin</a> makes this fast and intuitive.</p>
+    </details>
+
+    <details>
+      <summary><input type="checkbox" onchange="updateProgress()"> 3. 🏗️ Choose Your Tech Stack</summary>
+      <p>Pick the right tools for your frontend, backend, and mobile layers. React, Flutter, Firebase—your choices affect speed, scalability, and cost. <a href="https://quillbot.com/ai-writing-tools/ai-checklist-generator" target="_blank">QuillBot AI</a> can help compare options.</p>
+    </details>
+
+    <details>
+      <summary><input type="checkbox" onchange="updateProgress()"> 4. 🧑‍💻 Set Up Your Dev Environment</summary>
+      <p>Install essential tools like VS Code, Node.js, and Git. This step ensures your system is ready to build and test efficiently. <a href="https://code.visualstudio.com/docs/setup/setup-overview" target="_blank">VS Code Guide</a></p>
+    </details>
+
+    <details>
+      <summary><input type="checkbox" onchange="updateProgress()"> 5. 🔌 Build Core Features (Frontend)</summary>
+      <p>Start coding your app’s interface. Use components, navigation, and styling to bring your wireframes to life. <a href="https://platform.openai.com/examples" target="_blank">OpenAI Playground</a> can assist with code generation.</p>
+    </details>
+
+    <details>
+      <summary><input type="checkbox" onchange="updateProgress()"> 6. 🗃️ Build Backend API</summary>
+      <p>Create endpoints to handle data, authentication, and business logic. Firebase or Express.js are great starting points. <a href="https://firebase.google.com/docs/web/setup" target="_blank">Firebase Setup</a></p>
+    </details>
+
+    <details>
+      <summary><input type="checkbox" onchange="updateProgress()"> 7. 🔗 Connect Frontend to Backend</summary>
+      <p>Use Axios or Fetch to send and receive data between your UI and backend. This is where your app becomes dynamic. <a href="https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API" target="_blank">Fetch API Guide</a></p>
+    </details>
+
+    <details>
+      <summary><input type="checkbox" onchange="updateProgress()"> 8. 🔐 Add Authentication</summary>
+      <p>Secure your app with login/signup features. Firebase Auth is beginner-friendly and powerful. <a href="https://firebase.google.com/docs/auth" target="_blank">Firebase Auth</a></p>
+    </details>
+
+    <details>
+      <summary><input type="checkbox" onchange="updateProgress()"> 9. 🧪 Test Your App</summary>
+      <p>Run unit and integration tests to catch bugs early. Jest is great for web apps; Flutter has built-in testing tools. <a href="https://jestjs.io/docs/getting-started" target="_blank">Jest Testing</a></p>
+    </details>
+
+    <details>
+      <summary><input type="checkbox" onchange="updateProgress()"> 10. 🚀 Deploy Web App</summary>
+      <p>Host your app online using Vercel, Netlify, or GitHub Pages. This makes it accessible to users and testers. <a href="https://vercel.com/docs" target="_blank">Vercel Deployment</a></p>
+    </details>
+
+    <details>
+      <summary><input type="checkbox" onchange="updateProgress()"> 11. 📱 Deploy Mobile App</summary>
+      <p>Publish your mobile app to Google Play and Apple App Store. Follow platform guidelines carefully. <a href="https://docs.flutter.dev/deployment" target="_blank">Flutter Deployment</a></p>
+    </details>
+
+    <details>
+      <summary><input type="checkbox" onchange="updateProgress()"> 12. 🧠 Add AI Features</summary>
+      <p>Integrate AI for chat, recommendations, or automation. OpenAI’s API is flexible and powerful. <a href="https://platform.openai.com/docs" target="_blank">OpenAI API Docs</a></p>
+    </details>
+
+    <details>
+      <summary><input type="checkbox" onchange="updateProgress()"> 13. 📊 Track Usage & Analytics</summary>
+      <p>Monitor user behavior and app performance using Firebase Analytics or Google Analytics. <a href="https://firebase.google.com/docs/analytics" target="_blank">Firebase Analytics</a></p>
+    </details>
+
+    <details>
+      <summary><input type="checkbox" onchange="updateProgress()"> 14. 🛠️ Maintain & Update</summary>
+      <p>Use GitHub Actions or CI/CD tools to automate updates and keep your app fresh. <a href="https://docs.github.com/en/actions" target="_blank">GitHub Actions</a></p>
+    </details>
+
   </div>
   <div id="progress">Progress: 0% complete</div>
 
   <script>
     function updateProgress() {
-      const checkboxes = document.querySelectorAll('.step input[type="checkbox"]');
+      const checkboxes = document.querySelectorAll('input[type="checkbox"]');
       const checked = Array.from(checkboxes).filter(cb => cb.checked).length;
       const total = checkboxes.length;
       const percent = Math.round((checked / total) * 100);
